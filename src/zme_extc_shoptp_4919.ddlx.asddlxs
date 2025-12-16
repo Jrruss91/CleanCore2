@@ -1,0 +1,23 @@
+@Metadata.layer: #CUSTOMER
+annotate entity Z919_EXTC_ShopTP_919 with
+{
+  @UI.lineItem: [ { position: 21 , importance: #HIGH, label: 'Status'},
+                  { position: 10, type: #FOR_ACTION, dataAction: 'zzChangeStatus',
+                    label: 'Change Status' } ]
+  @UI.identification: [ {
+    position: 21 ,
+    label: 'Status'
+  } ]
+  zzstatuszaa;
+
+  @UI.lineItem: [ { position: 81 , importance: #HIGH, label: 'Date Modification' } ]
+  @UI.identification: [ { position: 80 , label: 'Date Modification' } ]
+
+  zzmoddatezaa;
+
+  @UI.lineItem: [ { position: 82 , importance: #HIGH, label: 'Discount' } ]
+  @UI.identification: [ { position: 80 , label: 'Discount' } ]
+
+  zzitemdiscountzaa;
+
+}

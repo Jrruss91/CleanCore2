@@ -1,0 +1,14 @@
+extension using interface z919_exti_shoptp_919
+implementation in class zbp_r_shoptp_4919 unique;
+
+extend behavior for shop
+
+{
+
+  action ( authorization : none ) zzChangeStatus result [1] $self;
+
+  validation zzValidateItemDisc on save { create; field zzitemdiscountzaa; }
+
+
+
+}
